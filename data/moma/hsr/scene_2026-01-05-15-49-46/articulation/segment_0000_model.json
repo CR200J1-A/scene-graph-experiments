@@ -1,0 +1,20 @@
+{
+  "position": null,
+  "axis": null,
+  "type": null,
+  "collinearity": null,
+  "w_T_a": null,
+  "cos_median": null,
+  "twist": null,
+  "pitch": null,
+  "thetas": null,
+  "bounds": null,
+  "id": 0,
+  "start_idx": 194,
+  "end_idx": 321,
+  "success": false,
+  "loss": null,
+  "motion_type": "unknown",
+  "last_observed_state": null,
+  "pairs_t": null
+}

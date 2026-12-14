@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>三维场景图实验结果</title>
+<link rel="stylesheet" href="./style.css">
+<script type="module" src="./main.js"></script>
+</head>
+<body>
+<header>
+  <div class="wrap nav"><a href="/scene-graphs/">← 场景图实验</a><nav aria-label="实验"><a href="#moma">MoMa-SG</a><a href="#fungraph">OpenFunGraph</a></nav></div>
+</header>
+<main class="wrap">
+  <div class="intro"><h1>三维场景图实验结果</h1><p>浏览 MoMa-SG 的彩色点云与关节估计，以及 OpenFunGraph 的功能关系和评估。</p></div>
+  <p id="error" role="alert" hidden></p>
+  <section id="moma">
+    <div class="section-head"><div><h2>MoMa-SG</h2><p id="moma-summary"></p></div><label>场景 <select id="moma-scene"></select></label></div>
+    <div class="layout">
+      <div class="viewport">
+        <canvas id="cloud" aria-label="三维点云，方向键旋转，正负键缩放" tabindex="0"></canvas>
+        <div class="overlay" id="cloud-status" role="status"></div>
+        <button id="reset" type="button">重置视角</button>
+      </div>
+      <aside class="panel">
+        <h3>关节估计</h3>
+        <label>交互片段 <select id="joint"></select></label>
+        <label class="toggle"><input id="show-axis" type="checkbox" checked> 显示选中关节轴和物体</label>
+        <div id="joint-data" aria-live="polite"></div>
+      </aside>
+    </div>
+    <div class="caption"><span>拖动旋转 · 滚轮缩放 · 按住 Shift 拖动平移</span><span id="point-count"></span></div>
+    <div class="links" id="moma-downloads"></div>
+    <details class="panel" id="diagnostics"><summary>关节诊断图与视频</summary><div id="media"></div></details>
+  </section>
+  <section id="fungraph">
+    <div class="section-head"><div><h2>OpenFunGraph</h2><p id="fun-summary"></p></div><label>场景 <select id="fun-scene"></select></label></div>
+    <p class="note">本批次归档包含功能关系边和评估日志摘要。可浏览网站已有的 <a href="/scene-graphs/">FunGraph3D 物体点云与全场景参考扫描</a>。本批次的重建点云文件尚未归档。</p>
+    <div class="layout fun-layout">
+      <div class="panel"><h3>召回率</h3><div id="metrics"></div></div>
+      <div class="panel"><h3>预测功能关系</h3><div id="edges"></div></div>
+    </div>
+    <div class="links" id="fun-downloads"></div>
+  </section>
+</main>
+</body>
+</html>
